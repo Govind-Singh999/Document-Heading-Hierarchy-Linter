@@ -1,0 +1,16 @@
+{
+  "headings": [
+    {
+      "level": 1,
+      "title": "Intro"
+    },
+    {
+      "level": 3,
+      "title": "Details"
+    },
+    {
+      "level": 2,
+      "title": "Summary"
+    }
+  ]
+}

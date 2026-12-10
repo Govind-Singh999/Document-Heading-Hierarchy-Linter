@@ -1,0 +1,11 @@
+{
+  "headings": 3,
+  "top_level_count": 1,
+  "multiple_top_levels": false,
+  "findings": [
+    {
+      "index": 2,
+      "reason": "skipped_level"
+    }
+  ]
+}
